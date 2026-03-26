@@ -1,0 +1,38 @@
+# Environment
+.env
+venv/
+.venv/
+node_modules/
+
+# Data & Output
+# Block everything in data/ except sample data and README
+data/*
+# Keep sample data and README
+!data/README.md
+!data/sample_*.csv
+logs/
+output/
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing & Coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+
+# Build & Distribution
+dist/
+build/
+*.egg-info/
+
+# Temporary Files
+*.log
+*.tmp
+*.temp
+*.pyc
+*.pyo
+
+# Round metadata (not project files)
+score.json
